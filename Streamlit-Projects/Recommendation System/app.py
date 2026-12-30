@@ -37,4 +37,4 @@ if st.button("Recommend"):
     st.write("Recommended Movies are:")
 
     for i in r:
-        st.write(i)
+        st.write(i) 
